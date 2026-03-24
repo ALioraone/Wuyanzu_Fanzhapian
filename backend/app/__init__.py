@@ -1,0 +1,1 @@
+"""Abstract Copywriting Generator Backend Application"""
